@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1088777393766",
+    "project_id": "evoluation-70126",
+    "storage_bucket": "evoluation-70126.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1088777393766:android:68b22d7714a9e42987bfa7",
+        "android_client_info": {
+          "package_name": "com.example.evaluation"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCiu42KwFVRQNhQ8wAYtnI-pOfFfaMGquA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
